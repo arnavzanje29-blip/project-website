@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#fff1f7"><meta name="description" content="A little world made with love for Dikshu.">
+  <title>A Little World for Dikshu ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&family=Caveat:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="petals" aria-hidden="true"></div>
+  <section id="gate" class="gate-screen">
+    <div class="gate-card">
+      <div class="tiny-flower">✿</div><p class="eyebrow">A LITTLE SOMETHING, JUST FOR YOU</p>
+      <h1>There's a little<br><em>world waiting.</em></h1>
+      <p class="muted">A secret garden has a secret key.<br>Do you know it, Dikshu?</p>
+      <form id="password-form"><label class="sr-only" for="password">Secret password</label><input id="password" type="password" inputmode="numeric" maxlength="6" placeholder="✧  ✧  ✧  ✧  ✧  ✧" autocomplete="off"><button class="primary" type="submit">Unlock your little world <span>♡</span></button></form>
+      <p id="password-message" class="feedback" aria-live="polite"></p>
+      <p class="micro">made with a little extra love</p>
+    </div>
+  </section>
+
+  <main id="site" class="hidden">
+    <header class="topbar"><a class="brand" href="#home" data-page="home">d<span>♡</span></a><nav id="desktop-nav"><button data-page="home" class="active">Home</button><button data-page="memories">Memories</button><button data-page="little">Little Dikshu</button><button data-page="drawings">Our drawings</button><button data-page="together">A shared memory</button><button data-page="letter">The letter</button><button data-page="music">Music</button><button data-page="surprise">Final surprise</button></nav><div class="top-actions"><button class="sound-toggle" id="sound-toggle" type="button" aria-pressed="false">♫ Sounds off</button><button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button></div></header>
+    <div id="mobile-nav" class="mobile-nav hidden"><button data-page="home">Home</button><button data-page="memories">Memories</button><button data-page="little">Little Dikshu</button><button data-page="drawings">Our drawings</button><button data-page="together">A shared memory</button><button data-page="letter">The letter</button><button data-page="music">Music</button><button data-page="surprise">Final surprise</button></div>
+    <nav class="quick-nav" id="quick-nav" aria-label="Quick navigation">
+      <button data-page="home">⌂<span>Home</span></button><button data-page="memories">♡<span>Memories</span></button><button data-page="little">✿<span>Little</span></button><button data-page="drawings">✎<span>Art</span></button><button data-page="together">∞<span>Us</span></button><button data-page="letter">✉<span>Letter</span></button><button data-page="music">♫<span>Music</span></button><button data-page="surprise">✧<span>Surprise</span></button>
+    </nav>
+
+    <section class="page active-page" id="page-home">
+      <div class="hero wrap"><div class="hero-copy"><p class="eyebrow">A PLACE THAT'S A LITTLE BIT YOURS</p><h1>Hey, <em>Dikshu.</em><br>Welcome to your<br>little world. <span class="heart">♡</span></h1><p class="hero-text">I gathered a few smiles, memories, favourite things and little pieces of my heart here. Take your time looking around.</p><button class="primary" data-page="memories">Wander through <span>↗</span></button><p class="handwritten">p.s. this was made just for you ✿</p></div><div class="hero-art"><div class="halo"></div><figure class="hero-photo"><img src="assets/gallery/page-12.jpg" alt="Dikshu smiling beneath pink bougainvillea"><figcaption>a little sunshine, in a frame</figcaption></figure><span class="float flower f1">✿</span><span class="float flower f2">✾</span><span class="float butterfly">🦋</span><span class="float sparkle">✧</span></div></div>
+      <div class="wrap home-note"><p class="eyebrow">A NOTE BEFORE YOU EXPLORE</p><h2>No rush. No expectations.<br><em>Just a little happiness.</em></h2><p>This isn't a question, or a request for anything in return. It's simply a small gift I wanted you to have.</p></div>
+      <div class="wrap tile-grid"><button class="tile tile-pink" data-page="memories"><span>01 / THE PHOTO ALBUM</span><strong>Our little<br>memories</strong><i>↗</i></button><button class="tile tile-blue" data-page="little"><span>02 / A TRIP BACK</span><strong>Little<br>Dikshu</strong><i>↗</i></button><button class="tile tile-lilac" data-page="drawings"><span>03 / MADE BY US</span><strong>Two little<br>drawings</strong><i>↗</i></button><button class="tile tile-cream" data-page="letter"><span>04 / FROM THE HEART</span><strong>A letter<br>for you</strong><i>↗</i></button></div>
+      <div class="wrap final-teaser"><span>✿</span><p>And there's one more tiny thing...</p><button class="text-link" data-page="surprise">Save it for the end →</button></div>
+    </section>
+
+    <section class="page wrap" id="page-memories" hidden><div class="section-heading"><p class="eyebrow">A FEW MOMENTS WORTH KEEPING</p><h1>Little snapshots of <em>you.</em></h1><p>Some days, some outfits, some smiles. I picked a few favourites so this little album feels like a collection, not a camera roll.</p></div><div class="photo-grid" id="gallery-grid">
+      <figure class="polaroid tilt-left"><img src="assets/gallery/page-01.jpg" alt="Dikshu in a lavender outfit"><figcaption>soft lilac kind of day ✿</figcaption></figure>
+      <figure class="polaroid tilt-right"><img src="assets/gallery/page-02.jpg" alt="Dikshu seated at a leafy cafe"><figcaption>a café moment</figcaption></figure>
+      <figure class="polaroid tilt-left"><img src="assets/gallery/page-03.jpg" alt="Dikshu at the café"><figcaption>caught in a little daydream</figcaption></figure>
+      <figure class="polaroid tilt-right"><img src="assets/gallery/page-08.jpg" alt="Dikshu at a café"><figcaption>one of those pretty days</figcaption></figure>
+      <figure class="polaroid tilt-left"><img src="assets/gallery/page-09.jpg" alt="Dikshu in pink"><figcaption>pretty in pink</figcaption></figure>
+      <figure class="polaroid tilt-right featured"><img src="assets/gallery/page-12.jpg" alt="Dikshu beneath bougainvillea flowers"><figcaption>under a sky full of flowers ♡</figcaption></figure>
+      <figure class="polaroid tilt-left"><img src="assets/gallery/page-16.jpg" alt="A close-up selfie of Dikshu"><figcaption>that smile</figcaption></figure>
+      <figure class="polaroid tilt-right"><img src="assets/gallery/page-18.jpg" alt="Dikshu taking a mirror selfie"><figcaption>a quiet little moment</figcaption></figure>
+    </div><p class="gallery-foot">Tap any photograph to see it a little closer. <span>♡</span></p></section>
+
+    <section class="page wrap" id="page-little" hidden><div class="section-heading"><p class="eyebrow">BEFORE ALL THESE RECENT MEMORIES</p><h1>Little <em>Dikshu.</em></h1><p>A tiny time capsule. The same special person, just a few chapters earlier.</p></div><div class="child-grid"><figure class="polaroid"><img src="assets/childhood/page-12.jpg" alt="Dikshu as a child in a traditional outfit"><figcaption>a little festive sparkle</figcaption></figure><figure class="polaroid"><img src="assets/childhood/page-14.jpg" alt="Dikshu as a child in a white dress"><figcaption>once upon a little time</figcaption></figure><figure class="polaroid"><img src="assets/childhood/page-17.jpg" alt="Dikshu as a child in yellow"><figcaption>the tiniest sunshine</figcaption></figure></div><p class="soft-note">I hope you always keep a little room in your heart for the child you used to be. ♡</p></section>
+
+    <section class="page wrap" id="page-drawings" hidden><div class="section-heading"><p class="eyebrow">A LITTLE CORNER FOR SOMETHING UNIQUE</p><h1>Two little drawings.<br><em>One shared memory.</em></h1><p>Not just pictures — little things we made for each other, with our own hands.</p></div><div class="art-grid"><figure class="art-card"><img src="assets/art/drawing-one.jpg" alt="Pencil drawing of two people in a gentle embrace"><figcaption><span>01 · A SHARED CREATION</span><strong>A moment held in pencil.</strong></figcaption></figure><figure class="art-card"><img src="assets/art/drawing-two.jpg" alt="Pencil drawing of two people hugging, with two pink hearts"><figcaption><span>02 · ANOTHER LITTLE KEEPSAKE</span><strong>Some feelings find their way onto paper.</strong></figcaption></figure></div><div class="art-note"><span>✿</span><p>Some memories are photographed. Some are drawn. Both are worth keeping.</p></div></section>
+
+    <section class="page wrap" id="page-together" hidden><div class="section-heading"><p class="eyebrow">A MEMORY WE SHARE</p><h1>Just the two of <em>us.</em></h1><p>I kept these apart from the rest of the album because they belong to a different little corner of the story.</p></div><div class="reveal-wrap"><div class="sealed-note" id="shared-teaser"><span class="seal">♡</span><h2>A little memory, kept safe.</h2><p>Whenever you're ready, open this tiny envelope.</p><button class="primary" id="reveal-shared">Open our memory <span>✧</span></button></div><div class="shared-grid hidden" id="shared-photos"><figure class="polaroid tilt-left"><img src="assets/together/page-05.jpg" alt="An outdoor selfie of the two of you"><figcaption>one of our little moments ♡</figcaption></figure><figure class="polaroid tilt-right"><img src="assets/together/page-20.jpg" alt="A photograph of the two of you together"><figcaption>a memory worth keeping</figcaption></figure></div></div><p class="soft-note">No labels needed. Just a memory that matters. ♡</p></section>
+
+    <section class="page wrap letter-page" id="page-letter" hidden><div class="letter-shell"><div class="letter-top"><span>✿ &nbsp; A LITTLE LETTER &nbsp; ✿</span><span>♡</span></div><p class="letter-title">To my favourite person,<br><em>Dikshu ♡</em></p><article id="letter-content">
+      <p>Hey Dikshu,</p>
+      <p>I honestly don't know where to begin. I've thought about what I should write here so many times, but somehow words never seem enough when it comes to someone who means this much.</p>
+      <p>First of all, I hope you know how special you are. And I don't mean that in some ordinary, everyday way. I mean that there are little things about you that stay with me, things you probably don't even realise I notice. Your smile, your random little expressions, the way you talk about things, your silly moments, and all those tiny details that make you exactly who you are.</p>
+      <p>I wish you could sometimes see yourself through my eyes. Maybe then you'd understand why I think you're such a beautiful person, not just because of how you look, but because of the person you are.</p>
+      <p>We've had our ups and downs. We've had moments that I wish had gone differently, moments when understanding each other wasn't easy, and times when things felt a little distant. I'm not going to pretend everything has always been perfect. But I don't want those difficult moments to erase the good ones or make me forget how much happiness you've brought into my life.</p>
+      <p>I know things aren't always simple, and I understand that we both have our own feelings, our own lives and our own ways of dealing with things. I'm not making this to ask you for anything. I don't want you to feel that you have to say something back or that you need to figure anything out.</p>
+      <p>I just wanted to make something that belongs to you.</p>
+      <p>Because somewhere between all our conversations, laughs, little arguments and random moments, you became someone I genuinely care about more than I can explain.</p>
+      <p>And yes, Dikshu, I love you. I don't think I need to hide that behind complicated sentences. But I also want you to know that my feelings aren't a responsibility you're supposed to carry. You deserve to be happy, comfortable and completely yourself.</p>
+      <p>If there's one thing I wish for you, it's that you never lose that little spark of yours. I hope you get the opportunities you've dreamed about, the happiness you sometimes forget you deserve, the confidence to chase everything you want and countless reasons to smile.</p>
+      <p>On days when you doubt yourself, I hope you remember that someone out here sees so many wonderful things in you.</p>
+      <p>I wish I could put every little memory into this page, every laugh, every conversation and every moment that made me smile. But then this would probably never end.</p>
+      <p>So I'll keep it simple.</p>
+      <p>Thank you for being Dikshu. Thank you for being someone whose existence has made certain parts of my life a little more beautiful.</p>
+      <p>You don't have to be perfect. You don't have to be happy every second. You don't have to be anything other than yourself.</p>
+      <p>And if this little surprise manages to make you smile even for a minute, then honestly, that's enough for me.</p>
+      <p>You are loved, Dikshu. More than these words could ever properly explain.</p>
+      <p>With lots of love,</p>
+      <p class="signature">Someone who will always wish beautiful things for you. ♡</p>
+    </article><div class="letter-bottom">folded with love, opened just for you ✧</div></div></section>
+
+    <section class="page wrap" id="page-music" hidden><div class="section-heading"><p class="eyebrow">A FEW SONGS FOR YOUR LITTLE WORLD</p><h1>Press play on a <em>feeling.</em></h1><p>I've gathered the four songs you mentioned. Choose where you'd like to listen — playback happens on the music service, not automatically here.</p></div><div class="song-list">
+      <article class="song"><div class="song-number">01</div><div class="record">♫</div><div class="song-info"><h3>Meri Banogi Kya</h3><p>a song for the soft moments</p></div><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Meri+Banogi+Kya+official+song">Listen ↗</a></article>
+      <article class="song"><div class="song-number">02</div><div class="record blue">♫</div><div class="song-info"><h3>Humnava Mere</h3><p>for a little nostalgia</p></div><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Humnava+Mere+official+song">Listen ↗</a></article>
+      <article class="song"><div class="song-number">03</div><div class="record lilac">♫</div><div class="song-info"><h3>Khat</h3><p>for the words between the words</p></div><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Khat+song+official">Listen ↗</a></article>
+      <article class="song"><div class="song-number">04</div><div class="record cream">♫</div><div class="song-info"><h3>Mein Tera</h3><p>one more for this little collection</p></div><a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Mein+Tera+official+song">Listen ↗</a></article>
+    </div><p class="music-foot">Tip: if you have a favourite official version or artist for any track, its direct link can replace the search link later.</p></section>
+
+    <section class="page wrap surprise-page" id="page-surprise" hidden><div class="surprise-card"><div class="gift-icon">🎁</div><p class="eyebrow">YOU MADE IT TO THE LAST LITTLE CORNER</p><h1>One last thing,<br><em>Dikshu.</em></h1><p>I hope life is gentle with you. I hope you find reasons to laugh on ordinary days, courage for the difficult ones, and people and places that make you feel completely yourself.</p><p>You deserve beautiful things — not because of anything you do for anyone else, but simply because you are you.</p><div class="big-heart">♡</div><p class="handwritten">Keep your little spark, always.</p><button class="text-link" data-page="home">Back to your little world ↗</button></div></section>
+    <footer><span>made with care by Arnav, for Dikshu ♡</span><span>✿ &nbsp; ♡ &nbsp; 🦋</span></footer>
+  </main>
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photograph preview"><button id="lightbox-close" aria-label="Close photograph">×</button><img id="lightbox-image" alt="Expanded memory"><p id="lightbox-caption"></p></div>
+  <script src="script.js"></script>
+</body></html>
